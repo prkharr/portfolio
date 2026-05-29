@@ -1,10 +1,5 @@
-import { ChatInterface } from "@/components/chat-interface";
-
-export const metadata = {
-  title: "Ask Prakhar – Portfolio AI",
-  description: "Chat with an AI that knows everything about Prakhar Pathak's background and skills.",
-};
+import { redirect } from "next/navigation";
 
 export default function ChatPage() {
-  return <ChatInterface />;
+  redirect("/#chat");
 }
